@@ -1,0 +1,22 @@
+# data artifacts (regenerable via fetch_data.py)
+data/
+data_backup/
+*.parquet
+
+# secrets — never commit API keys
+.env
+*.key
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os / editor
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
+
+# keep figures OUT of root but allow them under docs/
+/figures/
